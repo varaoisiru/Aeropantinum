@@ -7,13 +7,13 @@ slug: /overview
 
 # Overview
 
-![Serpantinum Banner](./assets/banner.png)
+![Aeropantinum](./images/lantana-orb-logo.svg)
 
-**Serpantinum** is a Wayland desktop shell. It started as ilyamiro's `nixos-configuration` dotfiles and became a dedicated shell.
+**Aeropantinum** is the lantana recolor of the upstream Serpantinum Wayland desktop shell, made as an extra Hyprland shell for Ray{a}ero-Lantana 1.0.
 
 ## Compositor configuration
 
-Serpantinum is only a desktop shell. It does not manage keybinds or monitors.
+Aeropantinum is only a desktop shell. It does not manage keybinds or monitors.
 
 Compositor guides:
 
@@ -40,4 +40,4 @@ Recolor GTK, Qt, terminals, editors and other apps with the shell palette: [App 
 
 ## Telemetry
 
-What anonymous data Serpantinum collects and how to turn it off: [Telemetry](./telemetry.md).
+What anonymous data the shell collects and how to turn it off: [Telemetry](./telemetry.md).
