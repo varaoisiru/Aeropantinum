@@ -14,12 +14,13 @@ Aeropantinum is the lantana recolor of a Quickshell desktop shell, made as an ex
 
 ![Default lantana wallpaper](docs/images/default-wallpaper.svg)
 
-Desktop screenshots of the Aeropantinum session will be added here once the session proof is done.
+| ![Ray{a}ero-Lantana installed desktop](docs/images/desktop.svg) | ![Start menu](docs/images/start-menu.svg) |
+| ![Aeropantinum session, lantana recolor](docs/images/aeropantinum-session.svg) | ![Fastfetch](docs/images/fastfetch.svg) |
 
 ## What it is
 
 - A desktop shell built on Quickshell for Wayland compositors.
-- Being recolored end to end in the lantana palette, with aero gloss bubble styling.
+- Recolored end to end in the lantana palette, with aero gloss bubble styling.
 - Packaged by Ray{a}ero-Lantana itself for its Ubuntu base, as an extra selectable Hyprland shell next to the edition's other desktops.
 - The self-updater is disabled in the Ray{a}ero-Lantana edition, so an upstream update cannot overwrite the rebrand. Updates come with the edition.
 
@@ -29,7 +30,7 @@ Hyprland, Niri, Sway, Mango and Umbriel. In Ray{a}ero-Lantana, Aeropantinum is s
 
 ## Installation
 
-In Ray{a}ero-Lantana 1.0, Aeropantinum is being packaged with the edition as an extra selectable Hyprland session. There will be nothing extra to install.
+In Ray{a}ero-Lantana 1.0, Aeropantinum is packaged with the edition as an extra selectable Hyprland session, Ray{a}ero Aeropantinum in the sign-in session picker. There is nothing extra to install, and the session is proven running in the edition.
 
 Outside Ray{a}ero-Lantana, there is no Aeropantinum installer of its own yet. The upstream installer covers Arch, Fedora, Void, Gentoo and NixOS, and it installs the upstream shell, not this recolor. It does not cover Ubuntu, which is why the edition packages Aeropantinum itself.
 
